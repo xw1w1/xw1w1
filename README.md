@@ -12,7 +12,7 @@
 
 I'm a software developer from Russia, mostly focused on game development and minecraft mods/plugins.
 
-- 🔭 **Currently working on:** Kanvas
+- 🔭 **Currently working on:** Kanvas\KgeMultiplatform (Arkitectury)
 - 💬 **Ask me about:** Minecraft, CS2, Java, Kotlin, C#
 - 📫 **Contact:** @turbotaliz (Discord)
 ---
